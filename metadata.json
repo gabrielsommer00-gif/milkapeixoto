@@ -1,0 +1,6 @@
+{
+  "name": "Milka Peixoto — Serviços de Diarista",
+  "description": "Serviços de limpeza e organização para casas, apartamentos e escritórios em Palmas, regiões Norte e Sul. Agende sua faxina com Milka Peixoto.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
